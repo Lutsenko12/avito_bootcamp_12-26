@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter (временные чекпоинты, сами .ipynb не трогает)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Датасеты и сабмиты
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+
+# Веса моделей, чекпоинты и JSON-кандидаты из ноутбуков
+outputs/
+checkpoints/
+qwen_checkpoints/
+qwen25_3b_avito_lora/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*candidates*.json
+*oof*.json
+*test_fold*.json
+
+# Кэши и логи
+.cache/
+wandb/
+mlruns/
+lightning_logs/
+logs/
+*.log
+
+# Секреты и ключи
+.env
+.env.*
+kaggle.json
+
+# IDE и системный мусор
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
